@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Every defect on this page is deliberate and listed in ground-truth.json. Do not fix them. -->
+  <header>
+    <p class="banner" role="note"><strong>Test fixture.</strong> This is not a real website. Every accessibility
+      defect on this page is deliberate.</p>
+  </header>
+  <main>
+    <h1>Page with known defects</h1>
+
+    <img id="d-image-alt" src="pixel.png" width="40" height="40">
+
+    <p><input id="d-label" type="text"></p>
+
+    <p id="d-color-contrast" style="color:#c8c8c8;background:#ffffff">This text has too little contrast.</p>
+
+    <p><a id="d-link-name" href="#top"><span></span></a></p>
+
+    <p><button id="d-button-name" type="button"></button></p>
+
+    <p><select id="d-select-name"><option>One</option><option>Two</option></select></p>
+
+    <div id="d-aria-roles" role="buton">Not a real role</div>
+
+    <div id="d-aria-required-attr" role="slider" tabindex="0" aria-label="Volume">Volume</div>
+
+    <ul id="d-list"><div>Not a list item</div></ul>
+
+    <p><input id="d-input-image-alt" type="image" src="pixel.png"></p>
+
+    <p id="d-valid-lang" lang="zz-notalanguage">Text in a language that does not exist.</p>
+
+    <p><label for="d-autocomplete-valid">Email</label>
+      <input id="d-autocomplete-valid" type="email" autocomplete="emale"></p>
+
+    <p><a href="index.html">Back to the fixture home page</a></p>
+  </main>
+</body>
+</html>

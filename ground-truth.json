@@ -1,0 +1,21 @@
+{
+  "about": "Every finding the AccessKit scanner must report for this fixture. Rule ids are axe-core rule ids. A finding is matched by page, rule and, where given, the element id in its CSS selector. Any finding on a page listed in cleanPages is a false positive.",
+  "cleanPages": ["index.html", "clean.html"],
+  "defects": [
+    { "page": "defects.html", "rule": "document-title", "wcag": "2.4.2", "element": null, "what": "The page has no <title>." },
+    { "page": "defects.html", "rule": "html-has-lang", "wcag": "3.1.1", "element": null, "what": "The <html> element has no lang attribute." },
+    { "page": "defects.html", "rule": "meta-viewport", "wcag": "1.4.4", "element": null, "what": "The viewport meta tag disables zoom (user-scalable=no, maximum-scale=1)." },
+    { "page": "defects.html", "rule": "image-alt", "wcag": "1.1.1", "element": "d-image-alt", "what": "An image with no alt attribute." },
+    { "page": "defects.html", "rule": "label", "wcag": "4.1.2", "element": "d-label", "what": "A text input with no label." },
+    { "page": "defects.html", "rule": "color-contrast", "wcag": "1.4.3", "element": "d-color-contrast", "what": "Light grey text (#c8c8c8) on white, contrast about 1.7:1." },
+    { "page": "defects.html", "rule": "link-name", "wcag": "2.4.4", "element": "d-link-name", "what": "A link with no text." },
+    { "page": "defects.html", "rule": "button-name", "wcag": "4.1.2", "element": "d-button-name", "what": "A button with no text." },
+    { "page": "defects.html", "rule": "select-name", "wcag": "4.1.2", "element": "d-select-name", "what": "A select with no label." },
+    { "page": "defects.html", "rule": "aria-roles", "wcag": "4.1.2", "element": "d-aria-roles", "what": "An invalid ARIA role (buton)." },
+    { "page": "defects.html", "rule": "aria-required-attr", "wcag": "4.1.2", "element": "d-aria-required-attr", "what": "A slider without aria-valuenow." },
+    { "page": "defects.html", "rule": "list", "wcag": "1.3.1", "element": "d-list", "what": "A <ul> that contains a <div> instead of <li>." },
+    { "page": "defects.html", "rule": "input-image-alt", "wcag": "1.1.1", "element": "d-input-image-alt", "what": "An image button with no alt text." },
+    { "page": "defects.html", "rule": "valid-lang", "wcag": "3.1.2", "element": "d-valid-lang", "what": "A lang attribute with a language that does not exist." },
+    { "page": "defects.html", "rule": "autocomplete-valid", "wcag": "1.3.5", "element": "d-autocomplete-valid", "what": "An autocomplete value that does not exist (emale)." }
+  ]
+}

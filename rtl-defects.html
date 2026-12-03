@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>صفحة اختبار بعيوب معروفة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Right-to-left content (Arabic, with a Hebrew section). Every defect on this page is deliberate and listed in
+       ground-truth.json. Do not fix them. -->
+  <header>
+    <p class="banner" role="note"><strong>صفحة اختبار.</strong> هذا ليس موقعًا حقيقيًا. كل عيب في إمكانية الوصول في
+      هذه الصفحة مقصود. <span lang="en" dir="ltr">Test fixture: every accessibility defect on this page is deliberate.</span></p>
+  </header>
+  <main>
+    <h1>صفحة اختبار بعيوب معروفة</h1>
+
+    <img id="r-image-alt" src="pixel.png" width="40" height="40">
+
+    <p><input id="r-label" type="text"></p>
+
+    <p><a id="r-link-name" href="#top"><span></span></a></p>
+
+    <section lang="he" dir="rtl">
+      <h2>קטע בעברית</h2>
+      <p id="r-color-contrast" style="color:#c8c8c8;background:#ffffff">לטקסט הזה יש ניגודיות נמוכה מדי.</p>
+      <p><button id="r-button-name" type="button"></button></p>
+      <p><select id="r-select-name"><option>אחת</option><option>שתיים</option></select></p>
+    </section>
+
+    <p><a href="index.html">العودة إلى الصفحة الرئيسية</a></p>
+  </main>
+</body>
+</html>

@@ -12,3 +12,6 @@ Arabic content with a Hebrew section), pages with none (`index.html`, `clean.htm
   keeps the pages out of search engines.
 
 Do not fix the defects in `defects.html` and `rtl-defects.html`: they are the test.
+
+`large/` is a website of its own with 1,000 generated pages, to measure how long a large scan takes and what it costs (register
+item N161). No page above links to it. Two pictures on each page have no text alternative, on purpose.
